@@ -24,17 +24,12 @@ programa
 	}
 }
 
-/* O programa lê um valor inteiro N colocado pelo usuário e usa dois laços "para" 
-aninhados para construir o triângulo retângulo numérico linha por linha. O laço externo 
-controla a altura de 1 até N, enquanto o laço interno imprime os números de 1 até o número 
-da linha atual, avançando para a próxima linha com uma quebra de linha ao término de cada 
-nível. */
 /* $$$ Portugol Studio $$$ 
  * 
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 227; 
+ * @POSICAO-CURSOR = 489; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
