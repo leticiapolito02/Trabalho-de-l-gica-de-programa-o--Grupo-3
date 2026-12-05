@@ -1,8 +1,8 @@
 /* Questão 13 - Encontrar o maior e o menor valor de uma matriz 4x4
- •	Descrição: Crie um programa que leia uma matriz 4x4 e encontre o maior e o menor 
-valor dessa matriz. */
+•	Descrição: Crie um programa que leia uma matriz 4x4 e encontre o maior e 
+o menor valor dessa matriz.
 
-// Código feito por Letícia da Costa Lepsch Polito- Grupo 3
+Código feito por Letícia da Costa Lepsch Polito */ 
 
 programa
 {
@@ -10,7 +10,7 @@ programa
 	{
 		inteiro matriz[4][4]
 		inteiro maior = 0, menor = 0
-
+		
 		para (inteiro linha = 0; linha < 4; linha++)
 		{
 			para (inteiro coluna = 0; coluna < 4; coluna++)
@@ -41,14 +41,12 @@ programa
 		escreva("\nMenor valor da matriz: ", menor)
 	}
 }
-
-
 /* $$$ Portugol Studio $$$ 
  * 
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 323; 
+ * @POSICAO-CURSOR = 528; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;

@@ -1,8 +1,8 @@
 /* Questão 15 - Soma de Dois Vetores
-•	Descrição: Crie um programa que leia dois vetores de 5 posições e gere um 
-terceiro vetor contendo a soma dos valores nas respectivas posições. */ 
+•	Descrição: Crie um programa que leia dois vetores de 5 posições e gere um terceiro vetor 
+contendo a soma dos valores nas respectivas posições.
 
-// Código feito por Letícia da Costa Lepsch Polito- Grupo 3
+Código feito por Letícia da Costa Lepsch Polito*/ 
 
 programa
 {
@@ -36,14 +36,12 @@ programa
 		}
 	}
 }
-
-
 /* $$$ Portugol Studio $$$ 
  * 
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 809; 
+ * @POSICAO-CURSOR = 794; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
