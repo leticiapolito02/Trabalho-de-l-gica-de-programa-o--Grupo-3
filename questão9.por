@@ -1,5 +1,9 @@
 programa
 {
+	//INGRID DE PAULA AMORIM - GRUPO 3
+
+	/*Descrição: Crie um programa que gere os primeiros N termos da 
+	sequência de Fibonacci, onde N é informado pelo usuário.*/
 	
 	funcao inicio()
 	{
@@ -13,7 +17,7 @@ programa
 		inteiro anterior = 0
 		inteiro atual = 1
 		inteiro proximo
-		escreva("Dig. a quant. de termos: ")
+		escreva("Dig. a quantidade de termos: ")
 		leia(n)
 
 		//o número não pode ser negativo
@@ -46,7 +50,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 852; 
+ * @POSICAO-CURSOR = 175; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;

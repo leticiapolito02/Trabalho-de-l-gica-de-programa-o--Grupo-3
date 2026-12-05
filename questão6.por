@@ -1,15 +1,16 @@
 programa
 {
-	//INGRID DE PAULA AMORIM
+	//INGRID DE PAULA AMORIM - GRUPO 3
+	
+	/*Descrição: Faça um programa que leia uma matriz 3x3 e verifique se ela é uma matriz identidade. 
+	A matriz identidade é uma matriz quadrada onde os elementos da diagonal principal são iguais a 1 
+	e os demais são iguais a 0.*/
+	
     funcao inicio()
     {
-    	   //Váriavel Matriz 3x3 para percorrer
         inteiro matriz[3][3]
-        //Verifica se a matriz é identidade, iniciamos como verdadeira para considerar que ela é identidade, caso ela encontre algum valor incorreto
-        //muda para falso
         logico identidade = verdadeiro
-
-        //Dois laços um para percorrer a linha e o outro a coluna(digitar todos os números)
+        
         para (inteiro L = 0; L < 3; L++)
         {
             para (inteiro C = 0; C < 3; C++)
@@ -23,10 +24,8 @@ programa
         {
             para (inteiro C = 0; C < 3; C++)
             {
-            	//Verificando a diagonal principal
                 se (L == C)
                 {
-                	//Se encontrar um valor diferente de 1 a variável passa a ser falsa
                     se (matriz[L][C] != 1)
                     {
                         identidade = falso
@@ -34,7 +33,6 @@ programa
                 }
                 senao
                 {
-                	//verificando se é diferente de 0
                     se (matriz[L][C] != 0)
                     {
                         identidade = falso
@@ -42,7 +40,6 @@ programa
                 }
             }
         }
-	//verificando se a variável identidade continua verdadeira 
         se (identidade == verdadeiro)
         {
             escreva("\nA matriz é identidade!")
@@ -58,7 +55,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 1468; 
+ * @POSICAO-CURSOR = 280; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
