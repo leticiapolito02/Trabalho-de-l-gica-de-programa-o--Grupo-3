@@ -1,5 +1,9 @@
 programa
 {
+	//INGRID DE PAULA AMORIM - GRUPO 3
+
+		/*Descrição: Escreva um programa que solicite ao usuário 
+		um número e informe se ele é primo ou não.*/
 	
 	funcao inicio()
 	{
@@ -34,7 +38,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 32; 
+ * @POSICAO-CURSOR = 50; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
