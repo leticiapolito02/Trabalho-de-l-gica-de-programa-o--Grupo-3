@@ -17,8 +17,7 @@ programa
 		para(inteiro i = 0; i < 5; i++)
 		{
 			escreva("Digite a altura em centimetros: \n")
-			//leia(Altura[i])se(Altura[i] < 0){escreva("Você digitou um numero negativo\n\n")pare}
-			leia(Altura[i])se(Altura[i] < 0){Altura[i] = Altura[i] * -1}
+			leia(Altura[i])se(Altura[i] < 0){escreva("Você digitou um numero negativo\n\n")pare}
 			faca
 			{
 				escreva("Digite o sexo: M para masculino e F para feminino \n")
@@ -40,14 +39,12 @@ programa
 	
 	}
 }
-
-
 /* $$$ Portugol Studio $$$ 
  * 
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 1202; 
+ * @POSICAO-CURSOR = 611; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;

@@ -3,14 +3,15 @@ programa
 	//Descrição: Crie um algoritmo que leia um vetor de 10 posições e depois ordene seus valores 
 	//em ordem crescente sem usar funções prontas ou bibliotecas.
 
-	//Daniel Rodrigues de Medeiros Faria - Grupo 3 
-	inclua biblioteca Util 
+	//Daniel Rodrigues de Medeiros Faria - Grupo 3  
 	
 	funcao  popula_vetor(real vetor[])
 	{
+		real numero
 		para(inteiro i = 0 ; i < 10 ; i++ )
 		{
-			vetor[i] = Util.sorteia(1,100)
+			escreva("insira o ",i+1,"* numero: ")
+			leia(vetor[i])
 		}
 		
 	}
@@ -49,6 +50,17 @@ programa
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
  * @POSICAO-CURSOR = 218; 
+ * @PONTOS-DE-PARADA = ;
+ * @SIMBOLOS-INSPECIONADOS = ;
+ * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
+ * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
+ */
+/* $$$ Portugol Studio $$$ 
+ * 
+ * Esta seção do arquivo guarda informações do Portugol Studio.
+ * Você pode apagá-la se estiver utilizando outro editor.
+ * 
+ * @POSICAO-CURSOR = 375; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
